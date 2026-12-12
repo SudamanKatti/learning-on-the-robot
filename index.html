@@ -5,7 +5,7 @@
 <meta name="description" content="Agent-guided mobile manipulation on LeKiwi. Real cube pickup demos, method, results, and research code.">
 <meta name="theme-color" content="#131a17">
 <title>Learning on the Robot</title>
-<link rel="stylesheet" href="style.css?v=previews-1"><script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=compact-layout-1"><script defer src="site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,16 +27,24 @@
 <p>Shift a part a few centimeters and a taught path can miss it. The base may need to move, the gripper may need a new angle, and the next attempt should use what the last one revealed. We give the robot a goal and explore how an agent can choose those adjustments from local camera and joint feedback.</p>
 <p class="callout">The task is complete when the robot brings the tagged cube back to the saved arm home pose and the wrist view still verifies it is held.</p></div>
 </div></section>
-<section class="dark"><div class="wrap">
-<div class="section-head" id="demos" tabindex="-1"><p class="eyebrow">REAL ROBOT DEMOS</p><h2>See the trial unfold.</h2><p>Watch the physical run, then compare the camera views with the path reconstructed from encoders.</p></div>
-<div class="demo-feature"><video controls playsinline preload="none" poster="assets/pickup-poster.png" aria-label="Full physical cube pickup"><source src="assets/pickup-full.mp4" type="video/mp4"><a href="assets/pickup-full.mp4">Open the full pickup video</a></video>
-<div><p class="eyebrow">FULL HARDWARE RUN</p><h3>Align, grasp, lift, and carry.</h3><p>The agent uses the camera to check the cube, adjusts the approach, and calls IK to move the arm. The wrist camera verifies retention through the return.</p><a href="#results" class="text-link">See the run evidence</a></div></div>
-<div class="replay-grid">
-<figure><video controls playsinline preload="none" poster="assets/two-camera-poster.jpg" aria-label="Front and wrist cameras alongside 3D replay"><source src="assets/two-camera-replay.mp4" type="video/mp4"><a href="assets/two-camera-replay.mp4">Open the two-camera replay</a></video><figcaption><strong>Two-camera replay</strong>Front and wrist views beside the planned and encoder-reconstructed paths.</figcaption></figure>
-<figure><video controls playsinline preload="none" poster="assets/replay-poster.png" aria-label="Standalone 3D trajectory reconstruction"><source src="assets/trajectory.mp4" type="video/mp4"><a href="assets/trajectory.mp4">Open the trajectory reconstruction</a></video><figcaption><strong>3D trajectory reconstruction</strong>The end-effector path reconstructed from joint encoders, with the robot motion isolated for inspection.</figcaption></figure>
+<section class="dark demo-section" id="demos" tabindex="-1"><div class="wrap">
+<div class="section-head"><p class="eyebrow">REAL ROBOT DEMOS</p><h2>See the trial unfold.</h2><p>Watch the physical run, then compare the camera views with the path reconstructed from encoders.</p></div>
+<div class="demo-grid">
+<figure class="demo-primary">
+<video controls playsinline preload="none" poster="assets/pickup-poster.png" aria-label="Full physical cube pickup"><source src="assets/pickup-full.mp4" type="video/mp4"><a href="assets/pickup-full.mp4">Open the full pickup video</a></video>
+<figcaption><h3>Full hardware run</h3><p>Watch the robot align, grasp, lift, and carry.</p><a href="#results" class="text-link">See the run evidence</a></figcaption>
+</figure>
+<figure>
+<video controls playsinline preload="none" poster="assets/two-camera-poster.jpg" aria-label="Front and wrist cameras alongside 3D replay"><source src="assets/two-camera-replay.mp4" type="video/mp4"><a href="assets/two-camera-replay.mp4">Open the two-camera replay</a></video>
+<figcaption><h3>Two-camera replay</h3><p>Front and wrist views alongside the planned and measured paths.</p></figcaption>
+</figure>
+<figure>
+<video controls playsinline preload="none" poster="assets/replay-poster.png" aria-label="Standalone 3D trajectory reconstruction"><source src="assets/trajectory.mp4" type="video/mp4"><a href="assets/trajectory.mp4">Open the trajectory reconstruction</a></video>
+<figcaption><h3>3D reconstruction</h3><p>Follow the gripper’s path reconstructed from joint encoders.</p></figcaption>
+</figure>
 </div></div></section>
-<section><div class="wrap">
-<div class="section-head" id="method" tabindex="-1"><p class="eyebrow">METHOD</p><h2>Observe. Move. Check.</h2><p>The agent plans in the robot’s base frame and uses visual evidence to decide what to do next.</p></div>
+<section id="method" tabindex="-1"><div class="wrap">
+<div class="section-head"><p class="eyebrow">METHOD</p><h2>Observe. Move. Check.</h2><p>The agent plans in the robot’s base frame and uses visual evidence to decide what to do next.</p></div>
 <div class="cards">
 <article><img src="assets/align.png" alt="LeKiwi aligning with the tagged cube" loading="lazy"><div><h3>Bring it into reach</h3><p>The front camera reads the ArUco tag. If the cube is outside a useful grasp region, the base moves and the agent observes again.</p></div></article>
 <article><img src="assets/approach.png" alt="The robot arm approaching the cube" loading="lazy"><div><h3>Plan the 3D approach</h3><p>The agent chooses a tool path, wrist roll, and jaw opening. Inverse kinematics turns the tool targets into joint targets.</p></div></article>
@@ -46,8 +54,8 @@
 <article><p class="eyebrow">PHYSICAL EXPERIMENT</p><h3>Agent-guided control</h3><p>The RoboSkills-inspired interface gives the agent separate tools for perception, base motion, arm IK, and outcome checks. A local shoulder-pan experiment updated action values using observed image feedback.</p></article>
 <article><p class="eyebrow">LEARNING EXPERIMENT</p><h3>Reward-weighted ACT</h3><p>ACT predicts a chunk of ten tool waypoints with XYZ, wrist roll, and jaw opening. Recorded rewards weight waypoint errors and AdamW updates the network. An ACT preview used real observations and generated candidates with zero motor writes.</p></article>
 </div></div></section>
-<section class="results"><div class="wrap">
-<div class="section-head" id="results" tabindex="-1"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Follow the seven episodes of real-robot training and compare training time with PPO and SAC in simulation. The placement evaluation is a separate experiment.</p></div>
+<section class="results" id="results" tabindex="-1"><div class="wrap">
+<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Follow the seven episodes of real-robot training and compare training time with PPO and SAC in simulation. The placement evaluation is a separate experiment.</p></div>
 <div class="result-grid">
 <article class="result"><p class="eyebrow">REAL-ROBOT TRAINING</p><h3><strong>6<span>/7</span></strong> successful training episodes</h3><ol class="trials" aria-label="Training episodes in order"><li><span class="episode-label">Ep. 1</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 2</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li class="fail"><span class="episode-label">Ep. 3</span><span class="episode-mark" aria-hidden="true">×</span><span class="episode-status">Stopped</span></li><li><span class="episode-label">Ep. 4</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 5</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 6</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 7</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li></ol><p>The agent used camera and joint feedback during training to adjust its next moves. Episode 3 stopped when the wrist camera could no longer verify retention.</p><div class="training-time" aria-labelledby="training-time-title">
 <h4 id="training-time-title">Training time</h4>
@@ -63,9 +71,9 @@
 </div>
 <div class="result-foot"><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
 </div></section>
-<section class="evidence">
+<section class="evidence" id="previews" tabindex="-1">
 <div class="wrap">
-<div class="section-head" id="previews" tabindex="-1"><span class="legacy-anchor" id="code" aria-hidden="true"></span>
+<div class="section-head"><span class="legacy-anchor" id="code" aria-hidden="true"></span>
 <p class="eyebrow">PREVIEWS &amp; LOGS</p><h2>Inside a pickup.</h2>
 <p>See how the robot moved, what the policy proposed, and what the cameras and encoders recorded.</p>
 </div>
