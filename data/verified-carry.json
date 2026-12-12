@@ -1,0 +1,305 @@
+{
+  "samples": [
+    {
+      "label": "before_carry",
+      "cube_px": {
+        "front": [
+          290.75,
+          391.25
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2212,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2093,
+        "arm_wrist_roll": 2026,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9768317937850952,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_0",
+      "cube_px": {
+        "front": [
+          290.75,
+          381.25
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2197,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2099,
+        "arm_wrist_roll": 2026,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9739667773246765,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_1",
+      "cube_px": {
+        "front": [
+          291.75,
+          356.5
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2145,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2146,
+        "arm_wrist_roll": 2026,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9664413332939148,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_2",
+      "cube_px": {
+        "front": [
+          292.75,
+          339.25
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2097,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2205,
+        "arm_wrist_roll": 2026,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9519176483154297,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_3",
+      "cube_px": {
+        "front": [
+          293.5,
+          322.5
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2052,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2265,
+        "arm_wrist_roll": 2026,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9443711638450623,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_4",
+      "cube_px": {
+        "front": [
+          296.0,
+          322.5
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2052,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2265,
+        "arm_wrist_roll": 2053,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.952480673789978,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_5",
+      "cube_px": {
+        "front": [
+          298.25,
+          321.25
+        ],
+        "wrist": null
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2020,
+        "arm_shoulder_lift": 2052,
+        "arm_elbow_flex": 2665,
+        "arm_wrist_flex": 2265,
+        "arm_wrist_roll": 2079,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": null,
+      "held_cube_match": 0.9590660333633423,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_6",
+      "cube_px": {
+        "front": [
+          352.75,
+          302.25
+        ],
+        "wrist": [
+          407.4038391113281,
+          406.54132080078125
+        ]
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2090,
+        "arm_shoulder_lift": 1996,
+        "arm_elbow_flex": 2666,
+        "arm_wrist_flex": 2348,
+        "arm_wrist_roll": 2080,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": 101.15901114999404,
+      "held_cube_match": 0.9557638168334961,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_7",
+      "cube_px": {
+        "front": [
+          392.0,
+          270.0
+        ],
+        "wrist": [
+          407.44842529296875,
+          406.4579772949219
+        ]
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2129,
+        "arm_shoulder_lift": 1918,
+        "arm_elbow_flex": 2666,
+        "arm_wrist_flex": 2508,
+        "arm_wrist_roll": 2081,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": 101.09224809405856,
+      "held_cube_match": 0.980609118938446,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_8",
+      "cube_px": {
+        "front": [
+          425.0,
+          225.25
+        ],
+        "wrist": [
+          407.3355712890625,
+          406.5264892578125
+        ]
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2155,
+        "arm_shoulder_lift": 1855,
+        "arm_elbow_flex": 2666,
+        "arm_wrist_flex": 2632,
+        "arm_wrist_roll": 2081,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": 101.12499501074483,
+      "held_cube_match": 0.9662013649940491,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_9",
+      "cube_px": {
+        "front": null,
+        "wrist": [
+          407.34686279296875,
+          406.605712890625
+        ]
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2185,
+        "arm_shoulder_lift": 1805,
+        "arm_elbow_flex": 2666,
+        "arm_wrist_flex": 2741,
+        "arm_wrist_roll": 2081,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": 101.20408823432241,
+      "held_cube_match": 0.9642210006713867,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "return_10",
+      "cube_px": {
+        "front": null,
+        "wrist": [
+          405.9140625,
+          279.0606689453125
+        ]
+      },
+      "joint_counts": {
+        "arm_shoulder_pan": 2212,
+        "arm_shoulder_lift": 1771,
+        "arm_elbow_flex": 2666,
+        "arm_wrist_flex": 2814,
+        "arm_wrist_roll": 2081,
+        "arm_gripper": 2295
+      },
+      "wrist_error_px": 41.485297706996306,
+      "held_cube_match": 0.9511517286300659,
+      "held_cube_shift_px": [
+        0,
+        0
+      ]
+    }
+  ],
+  "grasp_trial": "box_policy/runs/pickup/real/ik_grasp_1796958919898195132.json",
+  "held_jaw_count": 2295,
+  "verified_home_hold": true,
+  "cube_held_at_home": true
+}

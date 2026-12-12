@@ -1,0 +1,171 @@
+{
+  "trials": [
+    {
+      "action_counts": -22,
+      "before": {
+        "frame": "pan_learning_zero.jpg",
+        "encoder_counts": {
+          "arm_shoulder_pan": 2136,
+          "arm_shoulder_lift": 1282,
+          "arm_elbow_flex": 2983,
+          "arm_wrist_flex": 2864,
+          "arm_wrist_roll": 1003,
+          "arm_gripper": 2046
+        },
+        "cube_tag_corners": [
+          [
+            358.0,
+            379.0
+          ],
+          [
+            407.0,
+            382.0
+          ],
+          [
+            408.0,
+            436.0
+          ],
+          [
+            357.0,
+            432.0
+          ]
+        ],
+        "fingertip_px": [
+          354,
+          264
+        ],
+        "cube_tag_center_px": [
+          382,
+          407
+        ],
+        "horizontal_error_px": 28
+      },
+      "after": {
+        "frame": "pan_learning_-1.jpg",
+        "encoder_counts": {
+          "arm_shoulder_pan": 2118,
+          "arm_shoulder_lift": 1282,
+          "arm_elbow_flex": 2983,
+          "arm_wrist_flex": 2864,
+          "arm_wrist_roll": 1003,
+          "arm_gripper": 2046
+        },
+        "cube_tag_corners": [
+          [
+            358.0,
+            379.0
+          ],
+          [
+            407.0,
+            382.0
+          ],
+          [
+            408.0,
+            436.0
+          ],
+          [
+            357.0,
+            432.0
+          ]
+        ],
+        "fingertip_px": [
+          335,
+          266
+        ],
+        "cube_tag_center_px": [
+          382,
+          407
+        ],
+        "horizontal_error_px": 47
+      },
+      "reward_px": -19
+    },
+    {
+      "action_counts": 22,
+      "before": {
+        "frame": "pan_learning_return_-1.jpg",
+        "encoder_counts": {
+          "arm_shoulder_pan": 2130,
+          "arm_shoulder_lift": 1282,
+          "arm_elbow_flex": 2983,
+          "arm_wrist_flex": 2864,
+          "arm_wrist_roll": 1003,
+          "arm_gripper": 2046
+        },
+        "cube_tag_corners": [
+          [
+            357.0,
+            379.0
+          ],
+          [
+            408.0,
+            383.0
+          ],
+          [
+            408.0,
+            436.0
+          ],
+          [
+            357.0,
+            432.0
+          ]
+        ],
+        "fingertip_px": [
+          352,
+          265
+        ],
+        "cube_tag_center_px": [
+          382,
+          408
+        ],
+        "horizontal_error_px": 30
+      },
+      "after": {
+        "frame": "pan_learning_+1.jpg",
+        "encoder_counts": {
+          "arm_shoulder_pan": 2153,
+          "arm_shoulder_lift": 1282,
+          "arm_elbow_flex": 2983,
+          "arm_wrist_flex": 2864,
+          "arm_wrist_roll": 1003,
+          "arm_gripper": 2046
+        },
+        "cube_tag_corners": [
+          [
+            358.0,
+            379.0
+          ],
+          [
+            407.0,
+            382.0
+          ],
+          [
+            408.0,
+            436.0
+          ],
+          [
+            357.0,
+            432.0
+          ]
+        ],
+        "fingertip_px": [
+          374,
+          265
+        ],
+        "cube_tag_center_px": [
+          382,
+          407
+        ],
+        "horizontal_error_px": 8
+      },
+      "reward_px": 22
+    }
+  ],
+  "action_values_px": {
+    "-22": -19,
+    "22": 22
+  },
+  "preferred_action_counts": 22,
+  "updates": 2,
+  "scope": "local shoulder pan only"
+}
