@@ -23,3 +23,31 @@ main>section:not(.hero){padding-block:clamp(3.25rem,7vw,6rem)}.intro,.results{ba
 .episode-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .section-head:focus,.split[tabindex]:focus,main:focus{outline:none}
+
+.evidence .section-head{position:relative}
+.legacy-anchor{position:absolute;top:0}
+.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.evidence-wide{grid-column:1/-1}
+.trace-figure{margin-top:1rem;padding:.75rem .8rem .5rem;border:1px solid var(--line);border-radius:.5rem;background:var(--light)}
+.trace-figure svg{display:block;width:100%;max-height:250px}
+.trace-figure text{font:11px system-ui;fill:var(--soft)}
+.trace-grid line{stroke:#d2e0d3;stroke-width:1}
+.trace-goal,.trace-measured{fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.trace-goal{stroke:#9c641b;stroke-dasharray:6 4}
+.trace-measured{stroke:#17765e}
+.trace-figure figcaption{display:flex;flex-wrap:wrap;gap:.65rem 1.3rem;justify-content:center;color:var(--soft);font-size:.9rem}
+.trace-figure i{display:inline-block;width:1.4rem;vertical-align:middle;margin-right:.4rem;border-top:3px solid #17765e}
+.trace-figure .key-goal{border-top:3px dashed #9c641b}
+.log-details{margin-top:.9rem;padding:.65rem .8rem;border-radius:.4rem;background:var(--light)}
+.log-details summary{cursor:pointer;font-weight:750}
+.table-scroll{overflow-x:auto}
+.log-details table{width:100%;border-collapse:collapse;margin-top:.6rem;font-variant-numeric:tabular-nums}
+.log-details caption{text-align:left;font-size:.85rem;color:var(--soft);padding-bottom:.3rem}
+.log-details th,.log-details td{padding:.2rem .4rem;text-align:right;border-bottom:1px solid var(--line)}
+.pan-scores{margin:.8rem 0 0;font-variant-numeric:tabular-nums}
+.pan-scores div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .7rem;padding:.35rem 0;border-bottom:1px solid var(--line)}
+.pan-scores dd{font-weight:750;margin:0}
+.evidence-replay{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.3rem}
+.evidence-replay img{display:block;width:100%;border-radius:.4rem}
+@media(max-width:760px){.evidence-grid,.evidence-replay{grid-template-columns:1fr}.nav nav{flex-wrap:wrap}}
+@media(max-width:350px){:root{--nav-height:113px}}

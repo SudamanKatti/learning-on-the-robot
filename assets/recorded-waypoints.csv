@@ -1,45 +1,45 @@
-stage,sample,tip_model_x_m,tip_model_y_m,tip_model_z_m,arm_shoulder_pan_measured_counts,arm_shoulder_lift_measured_counts,arm_elbow_flex_measured_counts,arm_wrist_flex_measured_counts,arm_wrist_roll_measured_counts,arm_gripper_measured_counts,arm_shoulder_pan_target_counts,arm_shoulder_lift_target_counts,arm_elbow_flex_target_counts,arm_wrist_flex_target_counts,arm_wrist_roll_target_counts,arm_gripper_target_counts,front_frame,wrist_frame
-Base alignment,Cube starts left,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,,box_policy/runs/pickup/real/base_response_1796958501708812694_before_front.jpg,box_policy/runs/pickup/real/base_response_1796958501708812694_before_wrist.jpg
-Base alignment,Move left and forward,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,,box_policy/runs/pickup/real/base_response_1796958501708812694_after_front.jpg,box_policy/runs/pickup/real/base_response_1796958501708812694_after_wrist.jpg
-Base alignment,Recenter the cube,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,,box_policy/runs/pickup/real/base_response_1796958518522684515_after_front.jpg,box_policy/runs/pickup/real/base_response_1796958518522684515_after_wrist.jpg
-Base alignment,Close the depth gap,0.171098,-0.008584,0.047202,2205,1770,2666,2807,2079,2475,,,,,,,box_policy/runs/pickup/real/base_response_1796958772431062827_after_front.jpg,box_policy/runs/pickup/real/base_response_1796958772431062827_after_wrist.jpg
-Open-jaw alignment,Approach waypoint 1,0.245016,0.035297,0.019245,2019,2154,2665,2161,2026,2475,2020,2148,,2160,2026,,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_00_front.jpg,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_00_wrist.jpg
-Open-jaw alignment,Approach waypoint 2,0.248616,0.035924,0.012705,2019,2226,2665,2070,2026,2475,2016,2220,,2070,2026,,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_01_front.jpg,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_01_wrist.jpg
-Open-jaw alignment,Approach waypoint 3,0.250077,0.036179,0.005691,2019,2299,2665,1983,2026,2475,2016,2294,,1984,2026,,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_02_front.jpg,box_policy/runs/pickup/real/powered_pickup_left_final_1796958887552249904_hover_02_wrist.jpg
-Grasp and lift,At grasp depth,0.249353,0.036053,0.005093,2019,2301,2665,1984,2026,2475,2019,2299,2665,1983,2026,2479,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_approach_front.jpg,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_approach_wrist.jpg
-Grasp and lift,Force-limited closure,0.249408,0.035773,0.005093,2020,2301,2665,1984,2026,2295,,,,,,,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_closed_front.jpg,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_closed_wrist.jpg
-Grasp and lift,Standard lift,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,,,,,,,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_standard_lift_front.jpg,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_standard_lift_wrist.jpg
-Grasp and lift,Extended lift,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,,,,,,,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_lift_front.jpg,/home/team8/robotics_ws/box_policy/runs/pickup/real/ik_grasp_1796958919898195132_lift_wrist.jpg
-Lift control sample,Differential IK,0.249408,0.035773,0.005093,2020,2301,2665,1984,2026,2295,2020,2294,2665,1992,2026,2271,,
-Lift control sample,Differential IK,0.248295,0.035581,0.004494,2020,2301,2665,1989,2026,2295,2020,2287,2665,2000,2026,2271,,
-Lift control sample,Differential IK,0.247374,0.035422,0.003967,2020,2301,2664,1995,2026,2295,2020,2280,2665,2008,2026,2271,,
-Lift control sample,Differential IK,0.24634,0.035243,0.003739,2020,2298,2664,2003,2026,2295,2020,2273,2665,2016,2026,2271,,
-Lift control sample,Differential IK,0.245554,0.035107,0.003753,2020,2294,2664,2011,2026,2295,2020,2263,2665,2026,2026,2271,,
-Lift control sample,Differential IK,0.244871,0.034989,0.004246,2020,2286,2664,2023,2026,2295,2020,2254,2665,2036,2026,2271,,
-Lift control sample,Differential IK,0.244375,0.034904,0.004739,2020,2279,2664,2033,2026,2295,2020,2247,2665,2046,2026,2271,,
-Lift control sample,Differential IK,0.243869,0.034816,0.005238,2020,2272,2664,2043,2026,2295,2020,2240,2665,2056,2026,2271,,
-Lift control sample,Differential IK,0.24358,0.034766,0.005852,2020,2265,2664,2052,2026,2295,2020,2233,2665,2066,2026,2271,,
-Lift control sample,Differential IK,0.242575,0.034593,0.006024,2020,2259,2664,2063,2026,2295,2020,2227,2665,2076,2026,2271,,
-Lift control sample,Differential IK,0.242517,0.034583,0.006872,2020,2251,2664,2072,2026,2295,2020,2219,2665,2086,2026,2271,,
-Lift control sample,Differential IK,0.241512,0.034409,0.007178,2020,2244,2664,2084,2026,2295,2020,2212,2665,2096,2026,2271,,
-Lift control sample,Differential IK,0.240746,0.034277,0.007501,2020,2238,2665,2092,2026,2295,2020,2206,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.242,0.034493,0.008748,2020,2232,2665,2093,2026,2295,2020,2201,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.243471,0.034747,0.010113,2020,2226,2665,2093,2026,2295,2020,2196,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,2020,2191,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,2020,2188,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.246376,0.035249,0.012885,2020,2214,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271,,
-Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271,,
-Carry to home,Checked carry waypoint 1,0.249062,0.035714,0.016197,2020,2197,2665,2099,2026,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_0_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_0_wrist.jpg
-Carry to home,Checked carry waypoint 2,0.250498,0.035961,0.023078,2020,2145,2665,2146,2026,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_1_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_1_wrist.jpg
-Carry to home,Checked carry waypoint 3,0.247884,0.03551,0.027611,2020,2097,2665,2205,2026,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_2_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_2_wrist.jpg
-Carry to home,Checked carry waypoint 4,0.243967,0.034833,0.031359,2020,2052,2665,2265,2026,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_3_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_3_wrist.jpg
-Carry to home,Checked carry waypoint 5,0.244089,0.034309,0.031376,2020,2052,2665,2265,2053,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_4_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_4_wrist.jpg
-Carry to home,Checked carry waypoint 6,0.244223,0.033809,0.031403,2020,2052,2665,2265,2079,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_5_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_5_wrist.jpg
-Carry to home,Checked carry waypoint 7,0.238987,0.014112,0.035017,2090,1996,2666,2348,2080,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_6_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_6_wrist.jpg
-Carry to home,Checked carry waypoint 8,0.217186,0.003705,0.03717,2129,1918,2666,2508,2081,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_7_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_7_wrist.jpg
-Carry to home,Checked carry waypoint 9,0.199185,-0.001632,0.040724,2155,1855,2666,2632,2081,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_8_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_8_wrist.jpg
-Carry to home,Checked carry waypoint 10,0.181348,-0.006256,0.044085,2185,1805,2666,2741,2081,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_9_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_9_wrist.jpg
-Carry to home,Cube held at home,0.169036,-0.009496,0.047027,2212,1771,2666,2814,2081,2295,,,,,,,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_10_front.jpg,box_policy/runs/pickup/real/powered_pickup_demo_home_1796958951359024417_return_10_wrist.jpg
+stage,sample,tip_model_x_m,tip_model_y_m,tip_model_z_m,arm_shoulder_pan_measured_counts,arm_shoulder_lift_measured_counts,arm_elbow_flex_measured_counts,arm_wrist_flex_measured_counts,arm_wrist_roll_measured_counts,arm_gripper_measured_counts,arm_shoulder_pan_target_counts,arm_shoulder_lift_target_counts,arm_elbow_flex_target_counts,arm_wrist_flex_target_counts,arm_wrist_roll_target_counts,arm_gripper_target_counts
+Base alignment,Cube starts left,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,
+Base alignment,Move left and forward,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,
+Base alignment,Recenter the cube,0.168543,-0.009257,0.047012,2211,1771,2666,2816,2080,2273,,,,,,
+Base alignment,Close the depth gap,0.171098,-0.008584,0.047202,2205,1770,2666,2807,2079,2475,,,,,,
+Open-jaw alignment,Approach waypoint 1,0.245016,0.035297,0.019245,2019,2154,2665,2161,2026,2475,2020,2148,,2160,2026,
+Open-jaw alignment,Approach waypoint 2,0.248616,0.035924,0.012705,2019,2226,2665,2070,2026,2475,2016,2220,,2070,2026,
+Open-jaw alignment,Approach waypoint 3,0.250077,0.036179,0.005691,2019,2299,2665,1983,2026,2475,2016,2294,,1984,2026,
+Grasp and lift,At grasp depth,0.249353,0.036053,0.005093,2019,2301,2665,1984,2026,2475,2019,2299,2665,1983,2026,2479
+Grasp and lift,Force-limited closure,0.249408,0.035773,0.005093,2020,2301,2665,1984,2026,2295,,,,,,
+Grasp and lift,Standard lift,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,,,,,,
+Grasp and lift,Extended lift,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,,,,,,
+Lift control sample,Differential IK,0.249408,0.035773,0.005093,2020,2301,2665,1984,2026,2295,2020,2294,2665,1992,2026,2271
+Lift control sample,Differential IK,0.248295,0.035581,0.004494,2020,2301,2665,1989,2026,2295,2020,2287,2665,2000,2026,2271
+Lift control sample,Differential IK,0.247374,0.035422,0.003967,2020,2301,2664,1995,2026,2295,2020,2280,2665,2008,2026,2271
+Lift control sample,Differential IK,0.24634,0.035243,0.003739,2020,2298,2664,2003,2026,2295,2020,2273,2665,2016,2026,2271
+Lift control sample,Differential IK,0.245554,0.035107,0.003753,2020,2294,2664,2011,2026,2295,2020,2263,2665,2026,2026,2271
+Lift control sample,Differential IK,0.244871,0.034989,0.004246,2020,2286,2664,2023,2026,2295,2020,2254,2665,2036,2026,2271
+Lift control sample,Differential IK,0.244375,0.034904,0.004739,2020,2279,2664,2033,2026,2295,2020,2247,2665,2046,2026,2271
+Lift control sample,Differential IK,0.243869,0.034816,0.005238,2020,2272,2664,2043,2026,2295,2020,2240,2665,2056,2026,2271
+Lift control sample,Differential IK,0.24358,0.034766,0.005852,2020,2265,2664,2052,2026,2295,2020,2233,2665,2066,2026,2271
+Lift control sample,Differential IK,0.242575,0.034593,0.006024,2020,2259,2664,2063,2026,2295,2020,2227,2665,2076,2026,2271
+Lift control sample,Differential IK,0.242517,0.034583,0.006872,2020,2251,2664,2072,2026,2295,2020,2219,2665,2086,2026,2271
+Lift control sample,Differential IK,0.241512,0.034409,0.007178,2020,2244,2664,2084,2026,2295,2020,2212,2665,2096,2026,2271
+Lift control sample,Differential IK,0.240746,0.034277,0.007501,2020,2238,2665,2092,2026,2295,2020,2206,2665,2097,2026,2271
+Lift control sample,Differential IK,0.242,0.034493,0.008748,2020,2232,2665,2093,2026,2295,2020,2201,2665,2097,2026,2271
+Lift control sample,Differential IK,0.243471,0.034747,0.010113,2020,2226,2665,2093,2026,2295,2020,2196,2665,2097,2026,2271
+Lift control sample,Differential IK,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,2020,2191,2665,2097,2026,2271
+Lift control sample,Differential IK,0.244929,0.034999,0.011492,2020,2220,2665,2093,2026,2295,2020,2188,2665,2097,2026,2271
+Lift control sample,Differential IK,0.246376,0.035249,0.012885,2020,2214,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271
+Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271
+Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271
+Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271
+Lift control sample,Differential IK,0.246855,0.035332,0.013352,2020,2212,2665,2093,2026,2295,2020,2185,2665,2097,2026,2271
+Carry to home,Checked carry waypoint 1,0.249062,0.035714,0.016197,2020,2197,2665,2099,2026,2295,,,,,,
+Carry to home,Checked carry waypoint 2,0.250498,0.035961,0.023078,2020,2145,2665,2146,2026,2295,,,,,,
+Carry to home,Checked carry waypoint 3,0.247884,0.03551,0.027611,2020,2097,2665,2205,2026,2295,,,,,,
+Carry to home,Checked carry waypoint 4,0.243967,0.034833,0.031359,2020,2052,2665,2265,2026,2295,,,,,,
+Carry to home,Checked carry waypoint 5,0.244089,0.034309,0.031376,2020,2052,2665,2265,2053,2295,,,,,,
+Carry to home,Checked carry waypoint 6,0.244223,0.033809,0.031403,2020,2052,2665,2265,2079,2295,,,,,,
+Carry to home,Checked carry waypoint 7,0.238987,0.014112,0.035017,2090,1996,2666,2348,2080,2295,,,,,,
+Carry to home,Checked carry waypoint 8,0.217186,0.003705,0.03717,2129,1918,2666,2508,2081,2295,,,,,,
+Carry to home,Checked carry waypoint 9,0.199185,-0.001632,0.040724,2155,1855,2666,2632,2081,2295,,,,,,
+Carry to home,Checked carry waypoint 10,0.181348,-0.006256,0.044085,2185,1805,2666,2741,2081,2295,,,,,,
+Carry to home,Cube held at home,0.169036,-0.009496,0.047027,2212,1771,2666,2814,2081,2295,,,,,,

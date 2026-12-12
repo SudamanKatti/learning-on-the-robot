@@ -5,13 +5,13 @@
 <meta name="description" content="Agent-guided mobile manipulation on LeKiwi. Real cube pickup demos, method, results, and research code.">
 <meta name="theme-color" content="#131a17">
 <title>Learning on the Robot</title>
-<link rel="stylesheet" href="style.css?v=section-nav-2"><script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=previews-1"><script defer src="site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="wrap nav">
 <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span> Learning on the Robot</a>
-<nav aria-label="Sections"><a href="#demos">Demos</a><a href="#method">Method</a><a href="#results">Results</a><a href="#code">Code</a></nav>
+<nav aria-label="Sections"><a href="#demos">Demos</a><a href="#method">Method</a><a href="#results">Results</a><a href="#previews">Previews &amp; logs</a></nav>
 </div></header>
 <main id="main" tabindex="-1">
 <section class="hero" id="top"><div class="wrap hero-grid">
@@ -63,14 +63,30 @@
 </div>
 <div class="result-foot"><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
 </div></section>
-<section><div class="wrap split" id="code" tabindex="-1"><p class="eyebrow">CODE &amp; DATA</p><div><h2>Trace it back to the run.</h2><p>The hardware scripts and logs document the physical robot experiments. The scripts depend on the original robot setup and workspace. The live carry log identifies the IK controller; the ACT preview documents candidate actions from real observations.</p>
-<div class="resource"><a href="code/ik_grasp_lift.py">IK grasp and lift</a><span>Hardware controller</span></div>
-<div class="resource"><a href="code/lekiwi_pickup_left_final.py">Physical approach</a><span>Alignment script</span></div>
-<div class="resource"><a href="code/lekiwi_pickup_demo_home.py">Carry to saved home</a><span>Return script</span></div>
-<div class="resource"><a href="assets/recorded-waypoints.csv">Recorded waypoints</a><span>Measured and commanded encoders · CSV</span></div>
-<div class="resource"><a href="data/ik-grasp-and-lift.json">Grasp trace</a><span>Joint feedback · JSON</span></div>
-<div class="resource"><a href="data/act-hardware-preview.json">ACT preview</a><span>Real observations · zero motor writes</span></div>
-<div class="resource"><a href="data/pan-action-values.json">Shoulder-pan action values</a><span>Local hardware adaptation · JSON</span></div>
+<section class="evidence">
+<div class="wrap">
+<div class="section-head" id="previews" tabindex="-1"><span class="legacy-anchor" id="code" aria-hidden="true"></span>
+<p class="eyebrow">PREVIEWS &amp; LOGS</p><h2>Inside a pickup.</h2>
+<p>See how the robot moved, what the policy proposed, and what the cameras and encoders recorded.</p>
+</div>
+<div class="evidence-grid">
+<article class="result evidence-wide"><p class="eyebrow">ENCODER REPLAY · PHYSICAL ROBOT</p><h3>A lift, sample by sample</h3>
+<p>The shoulder-lift encoder follows the commanded change over 22 recorded samples. The traces show encoder counts during this one motion.</p>
+<figure class="trace-figure"><svg viewBox="0 0 580 151" role="img" aria-label="Shoulder lift goal decreases from 2294 to 2185 counts. Measured position follows from 2301 to 2212 counts.">
+<g class="trace-grid"><line x1="47" x2="557" y1="26.3" y2="26.3"/><text x="40" y="30.3" text-anchor="end">2300</text><line x1="47" x2="557" y1="59.5" y2="59.5"/><text x="40" y="63.5" text-anchor="end">2260</text><line x1="47" x2="557" y1="92.8" y2="92.8"/><text x="40" y="96.8" text-anchor="end">2220</text><line x1="47" x2="557" y1="126.0" y2="126.0"/><text x="40" y="130.0" text-anchor="end">2180</text></g>
+<polyline class="trace-goal" points="47.0,31.3 71.3,37.1 95.6,42.9 119.9,48.7 144.1,57.0 168.4,64.5 192.7,70.3 217.0,76.2 241.3,82.0 265.6,87.0 289.9,93.6 314.1,99.4 338.4,104.4 362.7,108.6 387.0,112.7 411.3,116.9 435.6,119.4 459.9,121.8 484.1,121.8 508.4,121.8 532.7,121.8 557.0,121.8"/><polyline class="trace-measured" points="47.0,25.5 71.3,25.5 95.6,25.5 119.9,28.0 144.1,31.3 168.4,37.9 192.7,43.8 217.0,49.6 241.3,55.4 265.6,60.4 289.9,67.0 314.1,72.8 338.4,77.8 362.7,82.8 387.0,87.8 411.3,92.8 435.6,92.8 459.9,97.8 484.1,99.4 508.4,99.4 532.7,99.4 557.0,99.4"/>
+<text x="47" y="145">Sample 1</text><text x="557" y="145" text-anchor="end">Sample 22</text></svg>
+<figcaption><span><i class="key-goal"></i>Commanded</span><span><i class="key-measured"></i>Measured</span></figcaption></figure>
+<a class="text-link" href="data/ik-grasp-and-lift.json">View the grasp and lift log</a> · <a class="text-link" href="assets/recorded-waypoints.csv">Recorded waypoints (CSV)</a></article>
+<article class="result"><p class="eyebrow">ACT · LIVE OBSERVATION PREVIEW</p><h3>Ten proposed waypoints</h3><p>ACT used a real camera observation to propose a tool path. This preview sent zero motor commands.</p>
+<details class="log-details"><summary>Show the proposed XYZ positions</summary>
+<div class="table-scroll"><table><caption>Model coordinates in millimeters</caption><thead><tr><th scope="col">Step</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Z</th></tr></thead><tbody><tr><th scope="row">1</th><td>173.7</td><td>-7.0</td><td>64.7</td></tr><tr><th scope="row">2</th><td>173.7</td><td>-7.0</td><td>64.7</td></tr><tr><th scope="row">3</th><td>173.8</td><td>-7.0</td><td>66.5</td></tr><tr><th scope="row">4</th><td>173.8</td><td>-7.0</td><td>67.4</td></tr><tr><th scope="row">5</th><td>173.9</td><td>-6.9</td><td>69.3</td></tr><tr><th scope="row">6</th><td>173.8</td><td>-6.8</td><td>67.3</td></tr><tr><th scope="row">7</th><td>173.7</td><td>-6.8</td><td>66.0</td></tr><tr><th scope="row">8</th><td>173.6</td><td>-6.7</td><td>64.2</td></tr><tr><th scope="row">9</th><td>173.6</td><td>-6.7</td><td>63.9</td></tr><tr><th scope="row">10</th><td>173.5</td><td>-6.7</td><td>64.2</td></tr></tbody></table></div></details>
+<a class="text-link" href="data/act-hardware-preview.json">View the ACT preview log</a></article>
+<article class="result"><p class="eyebrow">PHYSICAL FEEDBACK · LOCAL ADAPTATION</p><h3>Two shoulder-pan trials</h3><p>Two opposite motions received different scores from image feedback. In this local test, the agent preferred the positive adjustment.</p>
+<dl class="pan-scores"><div><dt>−22 encoder counts</dt><dd>-19 px score</dd></div><div><dt>+22 encoder counts</dt><dd>+22 px score</dd></div></dl>
+<a class="text-link" href="data/pan-action-values.json">View the pan trial log</a></article>
+<article class="result evidence-wide evidence-replay"><img src="assets/two-camera-poster.jpg" alt="Front and wrist camera stills with the reconstructed 3D path" loading="lazy"><div><p class="eyebrow">CAMERA REPLAY · PHYSICAL ROBOT</p><h3>Follow the cube through the carry</h3><p>The front and wrist views accompany the reconstructed gripper trajectory. The carry log records 12 observations from before the carry through its final check.</p>
+<a class="text-link" href="assets/two-camera-replay.mp4">Watch the two-camera replay</a> · <a class="text-link" href="data/verified-carry.json">View the carry log</a></div></article>
 </div></div></section>
 </main>
 <footer class="dark"><div class="wrap foot"><div><strong>Learning on the Robot</strong><p>Sudaman · Haowen · Hongtian<br>ROB-GY-6003</p></div><div><strong>References</strong><p><a href="https://relay-robot.github.io/FOR/#method">Relay project site</a> · <a href="https://github.com/openrobokit/roboskills">RoboSkills</a> · <a href="https://doi.org/10.15607/RSS.2023.XIX.016">ACT</a></p></div><a href="#top">Back to top</a></div></footer>
