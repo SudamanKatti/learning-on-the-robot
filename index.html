@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Agent-guided mobile manipulation on LeKiwi. Real cube pickup demos, method, results, and research code.">
 <meta name="theme-color" content="#131a17">
-<title>Learning on the Robot | Group 8</title>
+<title>Learning on the Robot</title>
 <link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
 </head>
 <body>
@@ -13,9 +13,9 @@
 <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span> Learning on the Robot</a>
 <nav aria-label="Sections"><a href="#demos">Demos</a><a href="#method">Method</a><a href="#results">Results</a><a href="#code">Code</a></nav>
 </div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="hero" id="top"><div class="wrap hero-grid">
-<div class="hero-copy"><p class="eyebrow"><span class="dot"></span> ROB-GY-6003 · GROUP 8</p>
+<div class="hero-copy"><p class="eyebrow"><span class="dot"></span> ROB-GY-6003</p>
 <h1>Learning on<br>the <em>Robot.</em></h1>
 <p class="lead">One AI agent, a small neural net, and a few ArUco tags. Can a robot work out how to pick up a cube after it moves?</p>
 <p class="byline">Sudaman · Haowen · Hongtian</p>
@@ -27,16 +27,16 @@
 <p>Shift a part a few centimeters and a taught path can miss it. The base may need to move, the gripper may need a new angle, and the next attempt should use what the last one revealed. We give the robot a goal and explore how an agent can choose those adjustments from local camera and joint feedback.</p>
 <p class="callout">The task is complete when the robot brings the tagged cube back to the saved arm home pose and the wrist view still verifies it is held.</p></div>
 </div></section>
-<section class="dark" id="demos"><div class="wrap">
-<div class="section-head"><p class="eyebrow">REAL ROBOT DEMOS</p><h2>See the trial unfold.</h2><p>Watch the physical run, then compare the camera views with the path reconstructed from encoders.</p></div>
+<section class="dark"><div class="wrap">
+<div class="section-head" id="demos" tabindex="-1"><p class="eyebrow">REAL ROBOT DEMOS</p><h2>See the trial unfold.</h2><p>Watch the physical run, then compare the camera views with the path reconstructed from encoders.</p></div>
 <div class="demo-feature"><video controls playsinline preload="none" poster="assets/pickup-poster.png" aria-label="Full physical cube pickup"><source src="assets/pickup-full.mp4" type="video/mp4"><a href="assets/pickup-full.mp4">Open the full pickup video</a></video>
 <div><p class="eyebrow">FULL HARDWARE RUN</p><h3>Align, grasp, lift, and carry.</h3><p>The agent uses the camera to check the cube, adjusts the approach, and calls IK to move the arm. The wrist camera verifies retention through the return.</p><a href="#results" class="text-link">See the run evidence</a></div></div>
 <div class="replay-grid">
-<figure><video controls playsinline preload="none" poster="assets/two-camera-poster.jpg" aria-label="Front and wrist cameras alongside 3D replay"><source src="assets/two-camera-replay.mp4" type="video/mp4"><a href="assets/two-camera-replay.mp4">Open the Team8 replay</a></video><figcaption><strong>Team8 replay</strong>Front and wrist views beside the planned and encoder-reconstructed paths.</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="assets/two-camera-poster.jpg" aria-label="Front and wrist cameras alongside 3D replay"><source src="assets/two-camera-replay.mp4" type="video/mp4"><a href="assets/two-camera-replay.mp4">Open the two-camera replay</a></video><figcaption><strong>Two-camera replay</strong>Front and wrist views beside the planned and encoder-reconstructed paths.</figcaption></figure>
 <figure><video controls playsinline preload="none" poster="assets/replay-poster.png" aria-label="Standalone 3D trajectory reconstruction"><source src="assets/trajectory.mp4" type="video/mp4"><a href="assets/trajectory.mp4">Open the trajectory reconstruction</a></video><figcaption><strong>3D trajectory reconstruction</strong>The end-effector path reconstructed from joint encoders, with the robot motion isolated for inspection.</figcaption></figure>
 </div></div></section>
-<section id="method"><div class="wrap">
-<div class="section-head"><p class="eyebrow">METHOD</p><h2>Observe. Move. Check.</h2><p>The agent plans in the robot’s base frame and uses visual evidence to decide what to do next.</p></div>
+<section><div class="wrap">
+<div class="section-head" id="method" tabindex="-1"><p class="eyebrow">METHOD</p><h2>Observe. Move. Check.</h2><p>The agent plans in the robot’s base frame and uses visual evidence to decide what to do next.</p></div>
 <div class="cards">
 <article><img src="assets/align.png" alt="LeKiwi aligning with the tagged cube" loading="lazy"><div><h3>Bring it into reach</h3><p>The front camera reads the ArUco tag. If the cube is outside a useful grasp region, the base moves and the agent observes again.</p></div></article>
 <article><img src="assets/approach.png" alt="The robot arm approaching the cube" loading="lazy"><div><h3>Plan the 3D approach</h3><p>The agent chooses a tool path, wrist roll, and jaw opening. Inverse kinematics turns the tool targets into joint targets.</p></div></article>
@@ -46,10 +46,10 @@
 <article><p class="eyebrow">PHYSICAL EXPERIMENT</p><h3>Agent-guided control</h3><p>The RoboSkills-inspired interface gives the agent separate tools for perception, base motion, arm IK, and outcome checks. A local shoulder-pan experiment updated action values using observed image feedback.</p></article>
 <article><p class="eyebrow">LEARNING EXPERIMENT</p><h3>Reward-weighted ACT</h3><p>ACT predicts a chunk of ten tool waypoints with XYZ, wrist roll, and jaw opening. Recorded rewards weight waypoint errors and AdamW updates the network. An ACT preview used real observations and generated candidates with zero motor writes.</p></article>
 </div></div></section>
-<section class="results" id="results"><div class="wrap">
-<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Follow the seven episodes of real-robot training and compare training time with PPO and SAC in simulation. The placement evaluation is a separate experiment.</p></div>
+<section class="results"><div class="wrap">
+<div class="section-head" id="results" tabindex="-1"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Follow the seven episodes of real-robot training and compare training time with PPO and SAC in simulation. The placement evaluation is a separate experiment.</p></div>
 <div class="result-grid">
-<article class="result"><p class="eyebrow">REAL-ROBOT TRAINING</p><h3><strong>6<span>/7</span></strong> training episodes verified at home</h3><ol class="trials" aria-label="Training episodes in order"><li><span class="episode-label">Ep. 1</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 2</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li class="fail"><span class="episode-label">Ep. 3</span><span class="episode-mark" aria-hidden="true">×</span><span class="episode-status">Stopped</span></li><li><span class="episode-label">Ep. 4</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 5</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 6</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 7</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li></ol><p>The agent used camera and joint feedback during training to adjust its next moves. Episode 3 stopped when the wrist camera could no longer verify retention. Episode 7 ended with the cube held at the saved home pose.</p><div class="training-time" aria-labelledby="training-time-title">
+<article class="result"><p class="eyebrow">REAL-ROBOT TRAINING</p><h3><strong>6<span>/7</span></strong> successful training episodes</h3><ol class="trials" aria-label="Training episodes in order"><li><span class="episode-label">Ep. 1</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 2</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li class="fail"><span class="episode-label">Ep. 3</span><span class="episode-mark" aria-hidden="true">×</span><span class="episode-status">Stopped</span></li><li><span class="episode-label">Ep. 4</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 5</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 6</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 7</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li></ol><p>The agent used camera and joint feedback during training to adjust its next moves. Episode 3 stopped when the wrist camera could no longer verify retention.</p><div class="training-time" aria-labelledby="training-time-title">
 <h4 id="training-time-title">Training time</h4>
 <dl><div><dt>Agent on the real robot</dt><dd>≈2 h</dd></div>
 <div><dt>PPO + SAC in simulation</dt><dd>51 h 36 min</dd></div></dl>
@@ -63,7 +63,7 @@
 </div>
 <div class="result-foot"><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
 </div></section>
-<section id="code"><div class="wrap split"><p class="eyebrow">CODE &amp; DATA</p><div><h2>Trace it back to the run.</h2><p>The hardware scripts and logs below come from Team8. The scripts are research records tied to the original robot and workspace. The live carry log identifies the IK controller; the ACT preview documents candidate actions from real observations.</p>
+<section><div class="wrap split" id="code" tabindex="-1"><p class="eyebrow">CODE &amp; DATA</p><div><h2>Trace it back to the run.</h2><p>The hardware scripts and logs document the physical robot experiments. The scripts depend on the original robot setup and workspace. The live carry log identifies the IK controller; the ACT preview documents candidate actions from real observations.</p>
 <div class="resource"><a href="code/ik_grasp_lift.py">IK grasp and lift</a><span>Hardware controller</span></div>
 <div class="resource"><a href="code/lekiwi_pickup_left_final.py">Physical approach</a><span>Alignment script</span></div>
 <div class="resource"><a href="code/lekiwi_pickup_demo_home.py">Carry to saved home</a><span>Return script</span></div>
@@ -73,5 +73,5 @@
 <div class="resource"><a href="data/pan-action-values.json">Shoulder-pan action values</a><span>Local hardware adaptation · JSON</span></div>
 </div></div></section>
 </main>
-<footer class="dark"><div class="wrap foot"><div><strong>Learning on the Robot</strong><p>Sudaman · Haowen · Hongtian<br>ROB-GY-6003 · Group 8</p></div><div><strong>References</strong><p><a href="https://relay-robot.github.io/FOR/#method">Relay project site</a> · <a href="https://github.com/openrobokit/roboskills">RoboSkills</a> · <a href="https://doi.org/10.15607/RSS.2023.XIX.016">ACT</a></p></div><a href="#top">Back to top</a></div></footer>
+<footer class="dark"><div class="wrap foot"><div><strong>Learning on the Robot</strong><p>Sudaman · Haowen · Hongtian<br>ROB-GY-6003</p></div><div><strong>References</strong><p><a href="https://relay-robot.github.io/FOR/#method">Relay project site</a> · <a href="https://github.com/openrobokit/roboskills">RoboSkills</a> · <a href="https://doi.org/10.15607/RSS.2023.XIX.016">ACT</a></p></div><a href="#top">Back to top</a></div></footer>
 </body></html>
