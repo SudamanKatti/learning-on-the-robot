@@ -47,16 +47,21 @@
 <article><p class="eyebrow">LEARNING EXPERIMENT</p><h3>Reward-weighted ACT</h3><p>ACT predicts a chunk of ten tool waypoints with XYZ, wrist roll, and jaw opening. Recorded rewards weight waypoint errors and AdamW updates the network. An ACT preview used real observations and generated candidates with zero motor writes.</p></article>
 </div></div></section>
 <section class="results" id="results"><div class="wrap">
-<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>The physical carry logs and the placement comparisons answer different questions and use separate evaluation settings.</p></div>
+<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>The hardware training result and timing comparison are shown together. The placement evaluation is a separate experiment.</p></div>
 <div class="result-grid">
-<article class="result"><p class="eyebrow">PHYSICAL ROBOT · DOCUMENTED CARRIES</p><h3><strong>6<span>/7</span></strong> verified at home</h3><ol class="trials" aria-label="Seven carry outcomes"><li aria-label="Attempt 1 verified">✓</li><li aria-label="Attempt 2 verified">✓</li><li class="fail" aria-label="Attempt 3 stopped">×</li><li aria-label="Attempt 4 verified">✓</li><li aria-label="Attempt 5 verified">✓</li><li aria-label="Attempt 6 verified">✓</li><li aria-label="Attempt 7 verified">✓</li></ol><p>Attempt 3 stopped when the wrist camera could no longer verify retention. The final carry log records the cube held at the saved home pose.</p><a class="text-link" href="data/verified-carry.json">Read the verified carry log</a></article>
+<article class="result"><p class="eyebrow">REAL-ROBOT TRAINING</p><h3><strong>6<span>/7</span></strong> training carries verified at home</h3><ol class="trials" aria-label="Seven documented training carry outcomes"><li aria-label="Attempt 1 verified">✓</li><li aria-label="Attempt 2 verified">✓</li><li class="fail" aria-label="Attempt 3 stopped">×</li><li aria-label="Attempt 4 verified">✓</li><li aria-label="Attempt 5 verified">✓</li><li aria-label="Attempt 6 verified">✓</li><li aria-label="Attempt 7 verified">✓</li></ol><p>Attempt 3 stopped when the wrist camera could no longer verify retention. The final carry log records the cube held at the saved home pose.</p><div class="training-time" aria-labelledby="training-time-title">
+<h4 id="training-time-title">Training time</h4>
+<dl><div><dt>Agent on the real robot</dt><dd>≈2 h</dd></div>
+<div><dt>PPO + SAC in simulation</dt><dd>51 h 36 min</dd></div></dl>
+<p>Elapsed time reported for each workflow. PPO and SAC are shown as one combined simulation campaign.</p>
+</div><a class="text-link" href="data/verified-carry.json">Read the verified carry log</a></article>
 <article class="result"><p class="eyebrow">PLACEMENT EVALUATION · FROM THE DECK</p><h3>Pickup outcomes</h3><div class="bars">
 <div><span>PPO <small>Simulation</small></span><meter min="0" max="18" value="12">12 of 18</meter><b>12/18</b></div>
 <div><span>SAC <small>Simulation</small></span><meter min="0" max="18" value="11">11 of 18</meter><b>11/18</b></div>
 <div><span>ACT + IK + AI <small>Separate machine</small></span><meter min="0" max="18" value="18">18 of 18</meter><b>18/18</b></div>
 </div><p>The settings differ. The 18/18 result is separate from the physical LeKiwi carry series.</p></article>
 </div>
-<div class="result-foot"><p><strong>~2 hours</strong> of direct hardware work reported in the deck. The earlier PPO and SAC simulation archive spans about <strong>51 h 36 min</strong>. These are elapsed times from different workflows.</p><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
+<div class="result-foot"><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
 </div></section>
 <section id="code"><div class="wrap split"><p class="eyebrow">CODE &amp; DATA</p><div><h2>Trace it back to the run.</h2><p>The hardware scripts and logs below come from Team8. The scripts are research records tied to the original robot and workspace. The live carry log identifies the IK controller; the ACT preview documents candidate actions from real observations.</p>
 <div class="resource"><a href="code/ik_grasp_lift.py">IK grasp and lift</a><span>Hardware controller</span></div>
