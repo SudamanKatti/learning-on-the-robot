@@ -78,3 +78,16 @@ main>section[tabindex]:focus{outline:none}
   .demo-grid{grid-template-columns:minmax(0,1fr)}
   .demo-grid video{max-height:250px}
 }
+
+@media(min-width:761px){
+  #method .cards img{height:clamp(100px,17vh,145px)}
+  #method .cards article div,#method .lanes article,#results .result,#previews .result{padding:clamp(.85rem,1.65vw,1.2rem)}
+  #method h3,#results h3,#previews h3{font-size:clamp(1.34rem,2vw,1.88rem)}
+  #results .result h3 strong{display:inline-block;vertical-align:baseline;margin:0 .32em 0 0;font-size:clamp(2.5rem,4vw,3.5rem)}
+  #results .training-time{margin-top:.8rem;padding:.65rem .8rem}
+  .evidence-wide{grid-column:auto}
+  .evidence-replay{display:flex;flex-direction:column;align-items:stretch;gap:.65rem}
+  .evidence-replay img{height:clamp(100px,18vh,145px);object-fit:contain;background:#131a17}
+  .trace-figure{margin-top:.7rem}
+  .trace-figure svg{max-height:150px}
+}
