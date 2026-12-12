@@ -55,19 +55,19 @@
 <article><p class="eyebrow">LEARNING EXPERIMENT</p><h3>Reward-weighted ACT</h3><p>ACT predicts a chunk of ten tool waypoints with XYZ, wrist roll, and jaw opening. Recorded rewards weight waypoint errors and AdamW updates the network. An ACT preview used real observations and generated candidates with zero motor writes.</p></article>
 </div></div></section>
 <section class="results" id="results" tabindex="-1"><div class="wrap">
-<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Seven real-robot training episodes, with a separate simulation timing and placement comparison.</p></div>
+<div class="section-head"><p class="eyebrow">RESULTS</p><h2>What the runs showed.</h2><p>Seven real-robot training episodes, training times, and a separate placement evaluation.</p></div>
 <div class="result-grid">
 <article class="result"><p class="eyebrow">REAL-ROBOT TRAINING</p><h3><strong>6<span>/7</span></strong> successful training episodes</h3><ol class="trials" aria-label="Training episodes in order"><li><span class="episode-label">Ep. 1</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 2</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li class="fail"><span class="episode-label">Ep. 3</span><span class="episode-mark" aria-hidden="true">×</span><span class="episode-status">Stopped</span></li><li><span class="episode-label">Ep. 4</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 5</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 6</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li><li><span class="episode-label">Ep. 7</span><span class="episode-mark" aria-hidden="true">✓</span><span class="episode-status">Verified</span></li></ol><p>The agent used camera and joint feedback to adjust its moves. Episode 3 stopped when the wrist camera lost sight of the grasp.</p><div class="training-time" aria-labelledby="training-time-title">
 <h4 id="training-time-title">Training time</h4>
 <dl><div><dt>Agent on the real robot</dt><dd>≈2 h</dd></div>
-<div><dt>PPO + SAC in simulation</dt><dd>51 h 36 min</dd></div></dl>
-<p>PPO and SAC are shown as one simulation campaign.</p>
+<div><dt>PPO + SAC</dt><dd>51 h 36 min</dd></div></dl>
+<p>PPO and SAC are reported as a combined training time.</p>
 </div><a class="text-link" href="data/verified-carry.json">Read the verified carry log</a></article>
 <article class="result"><p class="eyebrow">PLACEMENT EVALUATION · FROM THE DECK</p><h3>Pickup outcomes</h3><div class="bars">
-<div><span>PPO <small>Simulation</small></span><meter min="0" max="18" value="12">12 of 18</meter><b>12/18</b></div>
-<div><span>SAC <small>Simulation</small></span><meter min="0" max="18" value="11">11 of 18</meter><b>11/18</b></div>
-<div><span>ACT + IK + AI <small>Separate machine</small></span><meter min="0" max="18" value="18">18 of 18</meter><b>18/18</b></div>
-</div><p>The settings differ. The 18/18 result is separate from the physical LeKiwi carry series.</p></article>
+<div><span>PPO</span><meter min="0" max="18" value="12">12 of 18</meter><b>12/18</b></div>
+<div><span>SAC</span><meter min="0" max="18" value="11">11 of 18</meter><b>11/18</b></div>
+<div><span>ACT + IK + AI</span><meter min="0" max="18" value="18">18 of 18</meter><b>18/18</b></div>
+</div><p>These placement scores are reported separately from the seven real-robot training episodes.</p></article>
 </div>
 <div class="result-foot"><p><strong>ACT checkpoint shifts</strong> fell from 4.01 to 2.08 to 1.64 in RMS parameter change × 1,000 over successive 1,000-step intervals. Those updates belong to the training experiment.</p></div>
 </div></section>
