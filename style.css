@@ -15,3 +15,9 @@ main>section:not(.hero){padding-block:clamp(3.25rem,7vw,6rem)}.intro,.results{ba
 .training-time dd{margin:0;white-space:nowrap;font-weight:800;font-variant-numeric:tabular-nums}
 .training-time p{font-size:.88rem}
 .result-foot{grid-template-columns:1fr}
+
+.trials{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.32rem}
+.trials li{width:auto;height:auto;min-width:0;padding:.45rem .12rem;gap:.13rem;border-radius:.38rem;text-align:center;line-height:1.2}
+.episode-label{font-size:.77rem;white-space:nowrap}
+.episode-mark{font-size:1.05rem}
+.episode-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
